@@ -2,7 +2,9 @@
 
 ## Endpoint
 
+```
 POST /api/v1/recommend
+```
 
 ---
 
