@@ -12,9 +12,9 @@ RGA is a **deterministic, multi-phase recommendation platform** designed to help
 New to RGA? Start with these:
 
 - 👉 [[Overview]]
-- 👉 [[How-It-Works]]
-- 👉 [[API-Usage]]
-- 👉 [[Supported-Games]]
+- 👉 [[How It Works]]
+- 👉 [[API Usage]]
+- 👉 [[Supported Games]]
 
 ---
 
@@ -22,8 +22,8 @@ New to RGA? Start with these:
 
 Understand how the system is structured:
 
-- 👉 [[Architecture-Model]]
-- 👉 [[Deterministic-Guarantees]]
+- 👉 [[Architecture Model]]
+- 👉 [[Deterministic Guarantees]]
 
 📌 For full architectural rules, see `/doc/ARCHITECTURE.md`
 
@@ -33,8 +33,8 @@ Understand how the system is structured:
 
 Learn how to connect RGA with your app:
 
-- 👉 [[API-Usage]]
-- 👉 [[Supported-Games]]
+- 👉 [[API Usage]]
+- 👉 [[Supported Games]]
 
 📌 The API entrypoint is:
 
@@ -48,9 +48,9 @@ POST /api/v1/recommend
 
 Dive deeper into system behavior and governance:
 
-- 👉 [[Learning-Loop]]
+- 👉 [[Learning Loop]]
 - 👉 [[Observability]]
-- 👉 [[Design-Philosophy]]
+- 👉 [[Design Philosophy]]
 
 ---
 
